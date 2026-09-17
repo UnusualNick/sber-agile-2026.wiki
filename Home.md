@@ -6,7 +6,7 @@
 - Максим Бучельников — [@BBLD10W0-1010](https://github.com/BBLD10W0-1010)
 - София Макеенко — [@MakesoP](https://github.com/MakesoP)
 - Иван Митрофанов — [@soldurmom](https://github.com/soldurmom)
-
+- Ступина Дарья — [@ddhhaa](https://github.com/ddhhaa)
 ## Трекер и задачи
 
 - **GitHub Project:** [Sber Agile — ДЗ №1](https://github.com/users/UnusualNick/projects/1/views/1)
@@ -31,4 +31,4 @@ Story является дочерней задачей Epic; связь отоб
 - Ветка создана от Story, изменение закоммичено и отправлено, PR открыт и слит в `master`.
 - Преподавателю предоставлен отдельный доступ к Project; репозиторий и Wiki доступны публично.
 
-**Контрольный срок:** 18 сентября 2026 года, 12:00. Часовой пояс в материалах не указан.
+**Контрольный срок:** 18 сентября 2026 года, 12:00.
